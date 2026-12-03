@@ -1,0 +1,93 @@
+{
+  "$schema": "./stack.schema.json",
+  "name": "my-agent-skills-stack",
+  "sources": [
+    {
+      "id": "mattpocock-engineering",
+      "repo": "https://github.com/mattpocock/skills.git",
+      "branch": "main",
+      "mode": "directory",
+      "path": "skills/engineering",
+      "description": "All engineering skills from mattpocock/skills"
+    },
+    {
+      "id": "mattpocock-in-progress",
+      "repo": "https://github.com/mattpocock/skills.git",
+      "branch": "main",
+      "mode": "pick",
+      "path": "skills/in-progress",
+      "skills": [
+        "chief-of-staff",
+        "software-factory",
+        "perfect-docs"
+      ],
+      "description": "Selected in-progress skills from mattpocock/skills"
+    },
+    {
+      "id": "mattpocock-misc",
+      "repo": "https://github.com/mattpocock/skills.git",
+      "branch": "main",
+      "mode": "directory",
+      "path": "skills/misc",
+      "description": "All misc skills from mattpocock/skills"
+    },
+    {
+      "id": "mattpocock-productivity",
+      "repo": "https://github.com/mattpocock/skills.git",
+      "branch": "main",
+      "mode": "directory",
+      "path": "skills/productivity",
+      "description": "All productivity skills from mattpocock/skills"
+    },
+    {
+      "id": "vercel-agent-browser",
+      "repo": "https://github.com/vercel-labs/agent-browser.git",
+      "branch": "main",
+      "mode": "pick",
+      "path": "skills",
+      "skills": [
+        "agent-browser"
+      ],
+      "transforms": [
+        "agent-browser-agnostic"
+      ],
+      "description": "Browser automation CLI skill from vercel-labs/agent-browser"
+    },
+    {
+      "id": "pstack-verification",
+      "repo": "https://github.com/cursor/plugins.git",
+      "branch": "main",
+      "mode": "pick",
+      "path": "pstack/skills",
+      "skills": [
+        "create-formal-verification-skill",
+        "create-verification-skill",
+        "maintain-formal-verification-skill",
+        "maintain-verification-skill"
+      ],
+      "transforms": [
+        "pstack-agnostic"
+      ],
+      "description": "Verification and formal verification skills from cursor/plugins (pstack), adapted to be agent-agnostic"
+    },
+    {
+      "id": "pbakaus-impeccable",
+      "repo": "https://github.com/pbakaus/impeccable.git",
+      "branch": "main",
+      "mode": "pick",
+      "path": ".agents/skills",
+      "skills": [
+        "impeccable"
+      ],
+      "description": "Frontend design and craft skill from pbakaus/impeccable"
+    }
+  ],
+  "cliDependencies": [
+    {
+      "name": "agent-browser",
+      "installCommand": "npm install -g agent-browser@latest",
+      "checkCommand": "agent-browser --version",
+      "postInstallNote": "Run `agent-browser install` once if Chromium is not yet installed."
+    }
+  ]
+}

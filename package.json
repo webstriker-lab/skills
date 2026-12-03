@@ -1,0 +1,28 @@
+{
+  "name": "my-agent-skills-stack",
+  "version": "1.0.0",
+  "description": "Curated, agent-agnostic AI engineering skills stack with live upstream syncing for Claude Code, Antigravity, Cursor, Codex, and any Agent Skills-compatible tool.",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "bin": {
+    "my-agent-skills-stack": "./bin/cli.mjs",
+    "install-skills-stack": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "sync": "node ./bin/cli.mjs sync",
+    "install-stack": "node ./bin/cli.mjs install",
+    "verify": "node ./bin/cli.mjs verify"
+  },
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "antigravity",
+    "cursor",
+    "codex",
+    "skills"
+  ],
+  "license": "MIT"
+}
