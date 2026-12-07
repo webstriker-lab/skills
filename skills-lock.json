@@ -1,12 +1,12 @@
 {
   "generatedBy": "my-agent-skills-stack",
-  "syncedAt": "2026-12-06T14:46:03.183Z",
+  "syncedAt": "2026-12-07T17:39:38.786Z",
   "skillCount": 40,
   "repos": {
-    "https://github.com/mattpocock/skills.git#main": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
-    "https://github.com/vercel-labs/agent-browser.git#main": "f5457eab66a1f086deb6a0052bad0df7003a9b96",
-    "https://github.com/cursor/plugins.git#main": "ab87fbc2134ca71833bfb23e44ac4cb398960053",
-    "https://github.com/pbakaus/impeccable.git#main": "2c8eadfe116fd49e53ac8bc7e0b90495758335e5"
+    "https://github.com/mattpocock/skills.git#main": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+    "https://github.com/vercel-labs/agent-browser.git#main": "72471a630e5bf22cdadcd496ec1869119e81e030",
+    "https://github.com/cursor/plugins.git#main": "fed69df5f88e94d4915417e88d6f7c37759625b6",
+    "https://github.com/pbakaus/impeccable.git#main": "d94baf8aebc4a470f0e81cddcb0795d7bf4b76a8"
   },
   "skills": {
     "agent-browser": {
@@ -14,7 +14,7 @@
       "repo": "https://github.com/vercel-labs/agent-browser.git",
       "branch": "main",
       "upstreamPath": "skills/agent-browser",
-      "commit": "f5457eab66a1f086deb6a0052bad0df7003a9b96",
+      "commit": "72471a630e5bf22cdadcd496ec1869119e81e030",
       "transforms": [
         "agent-browser-agnostic"
       ],
@@ -27,7 +27,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/ask-matt",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -36,7 +36,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/in-progress/chief-of-staff",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -45,7 +45,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/code-review",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -54,7 +54,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/codebase-design",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -63,7 +63,7 @@
       "repo": "https://github.com/cursor/plugins.git",
       "branch": "main",
       "upstreamPath": "pstack/skills/create-formal-verification-skill",
-      "commit": "ab87fbc2134ca71833bfb23e44ac4cb398960053",
+      "commit": "fed69df5f88e94d4915417e88d6f7c37759625b6",
       "transforms": [
         "pstack-agnostic"
       ],
@@ -76,7 +76,7 @@
       "repo": "https://github.com/cursor/plugins.git",
       "branch": "main",
       "upstreamPath": "pstack/skills/create-verification-skill",
-      "commit": "ab87fbc2134ca71833bfb23e44ac4cb398960053",
+      "commit": "fed69df5f88e94d4915417e88d6f7c37759625b6",
       "transforms": [
         "pstack-agnostic"
       ],
@@ -89,7 +89,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/diagnosing-bugs",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -98,7 +98,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/domain-modeling",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -107,7 +107,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/misc/git-guardrails-claude-code",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -116,7 +116,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/productivity/grill-me",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -125,7 +125,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/grill-with-docs",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -134,7 +134,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/productivity/grilling",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -143,7 +143,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/productivity/handoff",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -152,7 +152,7 @@
       "repo": "https://github.com/pbakaus/impeccable.git",
       "branch": "main",
       "upstreamPath": ".agents/skills/impeccable",
-      "commit": "2c8eadfe116fd49e53ac8bc7e0b90495758335e5",
+      "commit": "d94baf8aebc4a470f0e81cddcb0795d7bf4b76a8",
       "transforms": [],
       "transformNotes": []
     },
@@ -161,7 +161,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/implement",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -170,7 +170,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/implement-spec",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -179,7 +179,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/improve-codebase-architecture",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -188,7 +188,7 @@
       "repo": "https://github.com/cursor/plugins.git",
       "branch": "main",
       "upstreamPath": "pstack/skills/maintain-formal-verification-skill",
-      "commit": "ab87fbc2134ca71833bfb23e44ac4cb398960053",
+      "commit": "fed69df5f88e94d4915417e88d6f7c37759625b6",
       "transforms": [
         "pstack-agnostic"
       ],
@@ -199,7 +199,7 @@
       "repo": "https://github.com/cursor/plugins.git",
       "branch": "main",
       "upstreamPath": "pstack/skills/maintain-verification-skill",
-      "commit": "ab87fbc2134ca71833bfb23e44ac4cb398960053",
+      "commit": "fed69df5f88e94d4915417e88d6f7c37759625b6",
       "transforms": [
         "pstack-agnostic"
       ],
@@ -212,7 +212,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/misc/migrate-to-shoehorn",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -221,7 +221,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/in-progress/perfect-docs",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -230,7 +230,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/pr",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -239,7 +239,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/prototype",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -248,7 +248,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/research",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -257,7 +257,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/retro",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -266,7 +266,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/misc/scaffold-exercises",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -275,7 +275,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/setup-matt-pocock-skills",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -284,7 +284,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/misc/setup-pre-commit",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -293,7 +293,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/in-progress/software-factory",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -302,7 +302,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/tdd",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -311,7 +311,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/productivity/teach",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -320,7 +320,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/productivity/to-questionnaire",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -329,7 +329,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/to-spec",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -338,7 +338,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/to-tickets",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -347,7 +347,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/triage",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -356,7 +356,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/productivity/wait-what",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -365,7 +365,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/wayfinder",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -374,7 +374,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/engineering/wizard",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     },
@@ -383,7 +383,7 @@
       "repo": "https://github.com/mattpocock/skills.git",
       "branch": "main",
       "upstreamPath": "skills/productivity/writing-for-agents",
-      "commit": "c31e1691f9d22911b0819d8bf8e4624fdf190a9f",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "transforms": [],
       "transformNotes": []
     }
